@@ -15,4 +15,8 @@ Rscript installpkg.R 1>log 2>err
 ## bash installpkg.sh 1>log 2>err 
 ```
 
+## Dependencies 
+
+1. curl (system)
+2. dplyr (R)
 
